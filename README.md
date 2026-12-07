@@ -52,7 +52,8 @@ plt.axis('on')
 
 ### Display the input Image
 
-<img width="601" height="514" alt="Screenshot 2025-10-09 134932" src="https://github.com/user-attachments/assets/7d997597-b279-411f-904f-ec31fc154188" />
+<img width="403" height="381" alt="Screenshot 2026-12-07 234046" src="https://github.com/user-attachments/assets/f60439d4-d67a-4948-9934-4a545f6c1949" />
+
 
 
 ### Display the Eroded Image
